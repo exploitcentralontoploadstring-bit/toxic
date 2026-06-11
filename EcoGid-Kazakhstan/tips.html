@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Полезные советы - EcoGid Kazakhstan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2e7d32',
+                        secondary: '#1b5e20',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-800 transition-colors duration-300">
+    <header class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2">
+                <span class="text-2xl font-bold text-primary">EcoGid</span>
+            </a>
+            <div class="hidden md:flex gap-8 items-center font-medium">
+                <a href="index.html" class="hover:text-primary transition-colors">Главная</a>
+                <a href="attractions.html" class="hover:text-primary transition-colors">Природа</a>
+                <a href="ecotourism.html" class="hover:text-primary transition-colors">Экотуризм</a>
+                <a href="news.html" class="hover:text-primary transition-colors">Новости</a>
+                <a href="tips.html" class="text-primary font-bold">Советы</a>
+                <a href="contacts.html" class="hover:text-primary transition-colors">Контакты</a>
+                <button id="theme-toggle" class="p-2 rounded-full hover:bg-gray-100 transition-colors">🌙</button>
+            </div>
+            <button class="md:hidden text-2xl" id="mobile-menu-btn">☰</button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100 absolute w-full left-0 px-6 py-4 flex flex-col gap-4 shadow-lg">
+            <a href="index.html">Главная</a>
+            <a href="attractions.html">Природа</a>
+            <a href="ecotourism.html">Экотуризм</a>
+            <a href="news.html">Новости</a>
+            <a href="tips.html" class="text-primary font-bold">Советы</a>
+            <a href="contacts.html">Контакты</a>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24">
+        <div class="container mx-auto px-6">
+            <h1 class="text-4xl font-bold mb-12 text-center">Как стать более экологичным?</h1>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Waste Sorting -->
+                <div class="bg-white border border-gray-100 p-8 rounded-3xl shadow-sm">
+                    <h2 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                        <span class="text-4xl">♻️</span> Сортировка отходов
+                    </h2>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="text-blue-500 font-bold">●</span>
+                            <p><strong>Бумага и картон:</strong> Складывайте отдельно от влажного мусора.</p>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-green-500 font-bold">●</span>
+                            <p><strong>Стекло:</strong> Удаляйте крышки и промывайте тару.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Energy Saving -->
+                <div class="bg-white border border-gray-100 p-8 rounded-3xl shadow-sm">
+                    <h2 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                        <span class="text-4xl">💡</span> Экономия ресурсов
+                    </h2>
+                    <div class="space-y-6">
+                        <div class="p-4 bg-gray-50 rounded-xl">
+                            <h4 class="font-bold mb-1">Выключайте свет</h4>
+                            <p class="text-sm text-gray-500">Простая привычка экономит до 15% электроэнергии в месяц.</p>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-xl">
+                            <h4 class="font-bold mb-1">Берегите воду</h4>
+                            <p class="text-sm text-gray-500">Закрывайте кран во время чистки зубов.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-8 text-center">
+        <p class="text-sm text-gray-500">&copy; 2024 EcoGid Kazakhstan</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

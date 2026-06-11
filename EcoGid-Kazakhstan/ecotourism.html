@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экотуризм - EcoGid Kazakhstan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2e7d32',
+                        secondary: '#1b5e20',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-800 transition-colors duration-300">
+    <header class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2">
+                <span class="text-2xl font-bold text-primary">EcoGid</span>
+                <span class="text-sm font-medium bg-primary text-white px-2 py-0.5 rounded">KZ</span>
+            </a>
+            <div class="hidden md:flex gap-8 items-center font-medium">
+                <a href="index.html" class="hover:text-primary transition-colors">Главная</a>
+                <a href="attractions.html" class="hover:text-primary transition-colors">Природа</a>
+                <a href="ecotourism.html" class="text-primary">Экотуризм</a>
+                <a href="news.html" class="hover:text-primary transition-colors">Новости</a>
+                <a href="tips.html" class="hover:text-primary transition-colors">Советы</a>
+                <a href="contacts.html" class="hover:text-primary transition-colors">Контакты</a>
+                <button id="theme-toggle" class="p-2 rounded-full hover:bg-gray-100 transition-colors">🌙</button>
+            </div>
+            <button class="md:hidden text-2xl" id="mobile-menu-btn">☰</button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100 absolute w-full left-0 px-6 py-4 flex flex-col gap-4 shadow-lg">
+            <a href="index.html">Главная</a>
+            <a href="attractions.html">Природа</a>
+            <a href="ecotourism.html" class="text-primary font-bold">Экотуризм</a>
+            <a href="news.html">Новости</a>
+            <a href="tips.html">Советы</a>
+            <a href="contacts.html">Контакты</a>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24">
+        <div class="container mx-auto px-6">
+            <h1 class="text-4xl font-bold mb-12 text-center">Экотуризм в Казахстане</h1>
+
+            <!-- Popular Routes -->
+            <section class="mb-20">
+                <h2 class="text-3xl font-bold mb-8">Популярные маршруты</h2>
+                <div class="space-y-6">
+                    <div class="bg-gray-50 p-8 rounded-3xl flex flex-col md:flex-row gap-8 items-center border border-gray-100">
+                        <div class="w-full md:w-1/3">
+                            <img src="https://images.unsplash.com/photo-1549400851-2292f7044036?auto=format&fit=crop&q=80&w=600" class="rounded-2xl shadow-md h-48 w-full object-cover">
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold mb-2">Тропа предков (Иле-Алатау)</h3>
+                            <p class="text-gray-600 mb-4">Увлекательный пеший маршрут через живописные ущелья, где можно увидеть реликтовые деревья и водопады.</p>
+                            <div class="flex gap-4 text-sm">
+                                <span class="bg-primary/10 text-primary px-3 py-1 rounded-full font-bold">Сложность: Средняя</span>
+                                <span class="bg-primary/10 text-primary px-3 py-1 rounded-full font-bold">Длительность: 6 часов</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Behavior Rules -->
+            <section class="bg-primary text-white p-12 rounded-3xl shadow-xl">
+                <h2 class="text-3xl font-bold mb-8">Правила поведения на природе</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="flex gap-4">
+                        <div class="text-4xl">🚭</div>
+                        <div>
+                            <h4 class="font-bold mb-2 text-xl">Не разводите костры</h4>
+                            <p class="text-white/80">Пользуйтесь горелками. Лесные пожары — главная угроза экосистеме Казахстана.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="text-4xl">🚮</div>
+                        <div>
+                            <h4 class="font-bold mb-2 text-xl">Забирайте мусор с собой</h4>
+                            <p class="text-white/80">Оставляйте место в лучшем состоянии, чем вы его нашли.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-8 text-center">
+        <p class="text-sm text-gray-500">&copy; 2024 EcoGid Kazakhstan</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
