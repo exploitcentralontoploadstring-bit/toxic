@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Природные достопримечательности - EcoGid Kazakhstan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2e7d32',
+                        secondary: '#1b5e20',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-800 transition-colors duration-300">
+    <!-- Header (Same as index) -->
+    <header class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2">
+                <span class="text-2xl font-bold text-primary">EcoGid</span>
+                <span class="text-sm font-medium bg-primary text-white px-2 py-0.5 rounded">KZ</span>
+            </a>
+            <div class="hidden md:flex gap-8 items-center font-medium">
+                <a href="index.html" class="hover:text-primary transition-colors">Главная</a>
+                <a href="attractions.html" class="text-primary">Природа</a>
+                <a href="ecotourism.html" class="hover:text-primary transition-colors">Экотуризм</a>
+                <a href="news.html" class="hover:text-primary transition-colors">Новости</a>
+                <a href="tips.html" class="hover:text-primary transition-colors">Советы</a>
+                <a href="contacts.html" class="hover:text-primary transition-colors">Контакты</a>
+                <button id="theme-toggle" class="p-2 rounded-full hover:bg-gray-100 transition-colors">🌙</button>
+            </div>
+            <button class="md:hidden text-2xl" id="mobile-menu-btn">☰</button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100 absolute w-full left-0 px-6 py-4 flex flex-col gap-4 shadow-lg">
+            <a href="index.html">Главная</a>
+            <a href="attractions.html" class="text-primary font-bold">Природа</a>
+            <a href="ecotourism.html">Экотуризм</a>
+            <a href="news.html">Новости</a>
+            <a href="tips.html">Советы</a>
+            <a href="contacts.html">Контакты</a>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-24">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h1 class="text-4xl font-bold mb-4">Природные сокровища Казахстана</h1>
+                <p class="text-gray-500 max-w-2xl mx-auto">Откройте для себя уникальные заповедные зоны и природные парки нашей страны</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Card 1: Charyn Canyon -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg border border-gray-100 group">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1549400851-2292f7044036?auto=format&fit=crop&q=80&w=800" alt="Чарынский каньон" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="text-sm font-bold text-primary mb-2">Алматинская область</div>
+                        <h3 class="text-2xl font-bold mb-4">Чарынский каньон</h3>
+                        <p class="text-gray-600 mb-6 line-clamp-3">
+                            Один из самых известных природных памятников Казахстана, часто называемый «младшим братом» Гранд-Каньона. Протянулся на 154 км вдоль реки Чарын.
+                        </p>
+                        <div class="bg-gray-50 p-4 rounded-xl border-l-4 border-primary italic text-sm text-gray-700">
+                            <strong>Интересный факт:</strong> Возраст каньона составляет около 12 миллионов лет.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Burabay -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg border border-gray-100 group">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1589201991404-585a9757626e?auto=format&fit=crop&q=80&w=800" alt="Бурабай" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="text-sm font-bold text-primary mb-2">Акмолинская область</div>
+                        <h3 class="text-2xl font-bold mb-4">Курорт Боровое (Бурабай)</h3>
+                        <p class="text-gray-600 mb-6 line-clamp-3">
+                            «Казахстанская Швейцария», известная своими горами, сосновыми лесами и кристально чистыми озерами. Жемчужина северного Казахстана.
+                        </p>
+                        <div class="bg-gray-50 p-4 rounded-xl border-l-4 border-primary italic text-sm text-gray-700">
+                            <strong>Интересный факт:</strong> В парке находится 14 крупных и множество мелких озер.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Kolsai Lakes -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-lg border border-gray-100 group">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1549400851-2292f7044036?auto=format&fit=crop&q=80&w=800" alt="Кольсайские озера" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="text-sm font-bold text-primary mb-2">Алматинская область</div>
+                        <h3 class="text-2xl font-bold mb-4">Кольсайские озера</h3>
+                        <p class="text-gray-600 mb-6 line-clamp-3">
+                            Система из трех высокогорных озер в северном Тянь-Шане. Каждое озеро имеет свой неповторимый цвет и окружено густыми лесами.
+                        </p>
+                        <div class="bg-gray-50 p-4 rounded-xl border-l-4 border-primary italic text-sm text-gray-700">
+                            <strong>Интересный факт:</strong> Озера называют «голубым ожерельем» Тянь-Шаня.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (Same as index) -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-500 text-sm">&copy; 2024 EcoGid Kazakhstan. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
